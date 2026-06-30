@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "509488746126",
+    "firebase_url": "https://portfolio-aa811-default-rtdb.firebaseio.com",
+    "project_id": "portfolio-aa811",
+    "storage_bucket": "portfolio-aa811.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:509488746126:android:c7b27e7bb82bcdd39943df",
+        "android_client_info": {
+          "package_name": "com.example.portfolio_notifier"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAX7hzH1YaAe5VHFoOktiK4ja_YQ8t18f4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
